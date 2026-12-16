@@ -26,8 +26,8 @@ Buka `http://127.0.0.1:8000`.
 Jangan tutup terminal selama aplikasi digunakan dengan mengunakan CTRL+C
 
 ## Pengujian
-
-Masukkan isi email pada halaman utama. Aplikasi menampilkan label SPAM atau BUKAN SPAM (HAM), serta probabilitas masing-masing kelas.
+https://naive-bayes-ht7wcuyy0-doy-the-website.vercel.app/
+Masukkan isi email pada halaman utama. Aplikasi menampilkan label SPAM atau BUKAN SPAM (HAM), serta probabilitas masing-masing kelas . 
 
 ## Evaluasi model
 

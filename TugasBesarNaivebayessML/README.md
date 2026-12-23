@@ -19,6 +19,14 @@ py -m venv venv
 venv\Scripts\activate
 py -m pip install -r requirements.txt
 py -m uvicorn main:app --reload
+
+jika tidak mau menggunakan venv maka
+cd TugasBesarNaivebayessML
+py -m pip install -r requirements.txt
+py -m uvicorn main:app --host 127.0.0.1 --port 8000
+
+jika berhasil, akan muncul pesan seperti:
+Uvicorn running on http://127.0.0.1:8000
 ```
 
 Buka `http://127.0.0.1:8000`.
